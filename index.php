@@ -29,8 +29,8 @@ declare(strict_types=1);
 //////////////////////
 // CONFIG
 //////////////////////
-const ADMIN_USERNAME = 'haeri@';
-const ADMIN_PASSWORD = '@Q!@p09q12p09';
+const ADMIN_USERNAME = 'USERNAME';
+const ADMIN_PASSWORD = 'PassWord';
 
 // Upload size
 const MAX_UPLOAD_BYTES = 200 * 1024 * 1024; // 200MB
